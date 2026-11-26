@@ -1,4 +1,4 @@
-# RepoPilot
+# SCRATCH AGENT REPOPILOT
 
 **RepoPilot** is a locally hosted AI coding agent that reads a Git repository, understands its structure, and applies code changes from natural-language instructions. It combines semantic retrieval (RAG), import-level dependency analysis, and a LangGraph workflow behind a minimal Flask web UI with live streaming output.
 
